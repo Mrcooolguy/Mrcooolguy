@@ -1,3 +1,3 @@
 <div align="center">
 
-![banner](https://file.garden/ajlD_5ykuAZFH1JJ/artfight/new%20animation%20bannerrrr.gif)
+![banner](https://file.garden/ajlD_5ykuAZFH1JJ/github/ezgif-11e6304b4a951efc.gif)
